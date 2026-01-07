@@ -8,12 +8,12 @@
   "license": "MIT",
   "dependencies": {
     "airtable": "^0.8.1",
-    "bcrypt": "^4.0.1",
+    "bcrypt": "^5.0.0",
     "cors": "^2.8.5",
     "dotenv": "^8.2.0",
-    "express": "^4.17.1",
+    "express": "^4.22.0",
     "mercadolibre": "^0.0.13",
-    "mongoose": "^5.9.10",
+    "mongoose": "^6.13.6",
     "twilio": "^3.43.0"
   },
   "devDependencies": {
